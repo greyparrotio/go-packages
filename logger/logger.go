@@ -22,7 +22,6 @@ var (
 )
 
 func init() {
-	Setup(LogRetentionDuration)
 	loggerCron := cron.New()
 	loggerCron.AddFunc("@midnight", func() {
 		log.Println("resetting logging destination ...")
